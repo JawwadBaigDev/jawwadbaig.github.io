@@ -1,0 +1,6 @@
+{
+  "name": "Jawwad Baig Portfolio",
+  "description": "High-end executive portfolio of Jawwad Baig (PhD, Computer Science), Enterprise IT Delivery Leader and Planning Analyst, featuring a server-side AI Recruiter Q&A assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

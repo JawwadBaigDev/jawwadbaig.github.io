@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-ink: #1f2d33;
+  --color-muted: #52646a;
+  --color-wine: #6b2430;
+  --color-teal: #176b68;
+  --color-rule: #ccd7d5;
+  --color-soft: #f3f6f5;
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: #f3f6f5;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccd7d5;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #176b68;
+}
+
+/* Print override styles */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #1f2d33 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
