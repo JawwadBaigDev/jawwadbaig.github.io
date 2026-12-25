@@ -1,0 +1,12 @@
+title: Dr Jawwad Baig
+exclude:
+  - src
+  - README.md
+  - server.ts
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - vite.config.ts
+  - metadata.json
+  - node_modules
+  - dist
