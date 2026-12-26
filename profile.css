@@ -47,6 +47,29 @@ figcaption,.poster a>span{display:block;font-size:15px;line-height:1.45;padding-
 .example figcaption{padding:20px 7% 25px;border-top:1px solid #36615d}
 .example p{font-size:clamp(22px,2vw,28px);color:#fffef5;margin:9px 0 0;letter-spacing:-.02em;line-height:1.24}
 .example .label,footer .label{color:#abded3;font-size:11px}
+.road-safety{margin-top:clamp(36px,4vw,60px);padding:clamp(22px,3.4vw,48px);background:#eaf0ea;border-radius:14px}
+.road-safety h3{font-size:clamp(30px,3vw,40px);margin:0 0 14px;text-wrap:balance}
+.road-safety strong{color:var(--ink)}
+.road-safety a{text-decoration:underline;text-underline-offset:3px}
+.road-safety a:hover{color:var(--ink)}
+.safety-data{display:grid;grid-template-columns:1fr 1.1fr;gap:6%;margin:32px 0}
+.safety-data table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+.safety-data caption{text-align:left;margin-bottom:12px}
+.safety-data th,.safety-data td{border-bottom:1px solid var(--line);padding:8px 0}
+.safety-data th:first-child{text-align:left}
+.safety-data td{font-size:clamp(19px,1.8vw,24px);color:var(--ink)}
+.safety-data sup{font-size:14px;position:absolute}
+.costs h4{margin-bottom:17px}
+.costs p,.coaching p{margin:0}
+.road-safety .source{font-size:14px;line-height:1.5;margin:7px 0 0}
+.costs .source+p{margin-top:18px}
+.coaching{border-top:1px solid #acbfb4;padding-top:26px}
+.coaching h4{font:normal clamp(24px,2.3vw,31px)/1.15 Georgia,serif;letter-spacing:-.025em;color:var(--ink);margin:0 0 12px}
+.coaching p+p{margin-top:10px}
+@media(max-width:900px){
+.safety-data{grid-template-columns:1fr;gap:26px;margin:24px 0}
+.road-safety{font-size:16px}
+}
 .session{display:grid;grid-template-columns:33fr 16fr;gap:3%;margin:clamp(36px,4vw,60px) 0}
 .poster a{display:block;font-weight:600}
 .publications{font-size:clamp(31px,3vw,40px)}
